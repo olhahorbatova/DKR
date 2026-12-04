@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f7f5f0;
+    color: #332d29;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.site-header {
+    background-color: #7c8d99;
+    border-bottom: 1px solid #5f6e78;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f1b18;
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+    .main-nav a {
+        color: #1f1b18;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 4px 8px;
+        border: 1px solid transparent;
+    }
+
+        .main-nav a:hover {
+            background-color: #6b7b86;
+        }
+
+        .main-nav a.active {
+            background-color: #f7f5f0;
+            border-color: #5f6e78;
+        }
+
+/* Основний контент */
+main {
+    flex: 1;
+    padding-top: 36px;
+    padding-bottom: 40px;
+}
+
+/* Hero-блок */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1 1 360px;
+}
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+        margin-top: 0;
+        margin-bottom: 16px;
+    }
+
+    .hero-text p {
+        margin-top: 0;
+        margin-bottom: 24px;
+        color: #4f4742;
+    }
+
+.hero-image {
+    flex: 0 1 420px;
+}
+
+    .hero-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid #8c8881;
+    }
+
+/* Кнопка */
+.btn {
+    display: inline-block;
+    background-color: #c9a679;
+    color: #241f1c;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 1px solid #5c4b37;
+}
+
+    .btn:hover {
+        background-color: #b89466;
+    }
+
+/* Картки на головній */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #fcfbf8;
+    border: 1px solid #8c8881;
+    padding: 20px;
+}
+
+    .card h2 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 1.2rem;
+        border-bottom: 1px solid #d6d1c7;
+        padding-bottom: 8px;
+    }
+
+    .card ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+
+    .card li {
+        margin-bottom: 6px;
+    }
+
+/* Внутрішні сторінки */
+.page-content h1 {
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.content-block {
+    margin-top: 28px;
+}
+
+    .content-block h2 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+
+/* Таблиця */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fcfbf8;
+}
+
+    .info-table th,
+    .info-table td {
+        border: 1px solid #8c8881;
+        padding: 10px 12px;
+        text-align: left;
+    }
+
+    .info-table th {
+        background-color: #e6dfd5;
+    }
+
+/* Списки */
+.plain-list,
+.numbered-list {
+    background-color: #fcfbf8;
+    border: 1px solid #8c8881;
+    padding: 18px 18px 18px 36px;
+    margin: 0;
+}
+
+    .plain-list li,
+    .numbered-list li {
+        margin-bottom: 8px;
+    }
+
+/* Блок про автора */
+.author-box {
+    margin-top: 32px;
+    background-color: #efeae1;
+    border: 1px solid #8c8881;
+    padding: 20px;
+}
+
+    .author-box h2 {
+        margin-top: 0;
+        font-size: 1.2rem;
+    }
+
+    .author-box p {
+        margin: 6px 0;
+    }
+
+/* Футер */
+.site-footer {
+    background-color: #7c8d99;
+    border-top: 1px solid #5f6e78;
+    color: #1f1b18;
+    font-size: 0.9rem;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+    .footer-inner p {
+        margin: 0;
+    }
